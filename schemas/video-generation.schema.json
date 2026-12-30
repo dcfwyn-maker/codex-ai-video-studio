@@ -1,0 +1,88 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "video-generation",
+  "type": "object",
+  "properties": {
+    "stage": {
+      "enum": [
+        "video-generation"
+      ]
+    },
+    "mode": {
+      "enum": [
+        "mock",
+        "import",
+        "gateway"
+      ]
+    },
+    "data": {
+      "type": "object",
+      "properties": {
+        "clips": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "id": {
+                "type": "string"
+              },
+              "path": {
+                "type": "string"
+              },
+              "duration": {
+                "type": "integer",
+                "minimum": 1
+              },
+              "revision": {
+                "type": "integer",
+                "minimum": 0
+              }
+            },
+            "required": [
+              "id",
+              "path",
+              "duration",
+              "revision"
+            ],
+            "additionalProperties": false
+          }
+        },
+        "provider": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "clips",
+        "provider"
+      ],
+      "additionalProperties": false
+    },
+    "artifacts": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "path": {
+            "type": "string"
+          },
+          "sha256": {
+            "type": "string",
+            "pattern": "^[0-9a-f]{64}$"
+          }
+        },
+        "required": [
+          "path",
+          "sha256"
+        ],
+        "additionalProperties": false
+      }
+    }
+  },
+  "required": [
+    "stage",
+    "mode",
+    "data",
+    "artifacts"
+  ],
+  "additionalProperties": false
+}

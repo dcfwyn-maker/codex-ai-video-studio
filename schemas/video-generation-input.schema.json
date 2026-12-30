@@ -1,0 +1,22 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "video-generation-input",
+  "type": "object",
+  "properties": {
+    "project": {
+      "$ref": "project.schema.json"
+    },
+    "keyframe-generation": {
+      "$ref": "keyframe-generation.schema.json"
+    },
+    "motion-prompt": {
+      "$ref": "motion-prompt.schema.json"
+    }
+  },
+  "required": [
+    "project",
+    "keyframe-generation",
+    "motion-prompt"
+  ],
+  "additionalProperties": false
+}

@@ -1,0 +1,108 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "storyboard-design",
+  "type": "object",
+  "properties": {
+    "stage": {
+      "enum": [
+        "storyboard-design"
+      ]
+    },
+    "mode": {
+      "enum": [
+        "mock",
+        "import",
+        "gateway"
+      ]
+    },
+    "data": {
+      "type": "object",
+      "properties": {
+        "shots": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "id": {
+                "type": "string",
+                "pattern": "^S[0-9]{2}$"
+              },
+              "start": {
+                "type": "integer",
+                "minimum": 0
+              },
+              "duration": {
+                "type": "integer",
+                "minimum": 1
+              },
+              "role": {
+                "type": "string"
+              },
+              "motion": {
+                "type": "string"
+              },
+              "visual": {
+                "type": "string"
+              },
+              "caption": {
+                "type": "string"
+              },
+              "transition": {
+                "enum": [
+                  "cut"
+                ]
+              }
+            },
+            "required": [
+              "id",
+              "start",
+              "duration",
+              "role",
+              "motion",
+              "visual",
+              "caption",
+              "transition"
+            ],
+            "additionalProperties": false
+          }
+        },
+        "duration": {
+          "type": "integer",
+          "minimum": 1
+        }
+      },
+      "required": [
+        "shots",
+        "duration"
+      ],
+      "additionalProperties": false
+    },
+    "artifacts": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "path": {
+            "type": "string"
+          },
+          "sha256": {
+            "type": "string",
+            "pattern": "^[0-9a-f]{64}$"
+          }
+        },
+        "required": [
+          "path",
+          "sha256"
+        ],
+        "additionalProperties": false
+      }
+    }
+  },
+  "required": [
+    "stage",
+    "mode",
+    "data",
+    "artifacts"
+  ],
+  "additionalProperties": false
+}

@@ -1,0 +1,84 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "quality-control",
+  "type": "object",
+  "properties": {
+    "stage": {
+      "enum": [
+        "quality-control"
+      ]
+    },
+    "mode": {
+      "enum": [
+        "mock",
+        "import",
+        "gateway"
+      ]
+    },
+    "data": {
+      "type": "object",
+      "properties": {
+        "technical_pass": {
+          "type": "boolean"
+        },
+        "checks": {
+          "type": "object",
+          "properties": {},
+          "required": [],
+          "additionalProperties": true
+        },
+        "semantic_review": {
+          "enum": [
+            "pending_human",
+            "not_applicable_mock"
+          ]
+        },
+        "human_checklist": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "duration": {
+          "type": "number",
+          "minimum": 0
+        }
+      },
+      "required": [
+        "technical_pass",
+        "checks",
+        "semantic_review",
+        "human_checklist",
+        "duration"
+      ],
+      "additionalProperties": false
+    },
+    "artifacts": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "path": {
+            "type": "string"
+          },
+          "sha256": {
+            "type": "string",
+            "pattern": "^[0-9a-f]{64}$"
+          }
+        },
+        "required": [
+          "path",
+          "sha256"
+        ],
+        "additionalProperties": false
+      }
+    }
+  },
+  "required": [
+    "stage",
+    "mode",
+    "data",
+    "artifacts"
+  ],
+  "additionalProperties": false
+}

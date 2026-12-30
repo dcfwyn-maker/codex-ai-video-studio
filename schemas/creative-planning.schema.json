@@ -1,0 +1,89 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "creative-planning",
+  "type": "object",
+  "properties": {
+    "stage": {
+      "enum": [
+        "creative-planning"
+      ]
+    },
+    "mode": {
+      "enum": [
+        "mock",
+        "import",
+        "gateway"
+      ]
+    },
+    "data": {
+      "type": "object",
+      "properties": {
+        "concept": {
+          "type": "string"
+        },
+        "audience": {
+          "type": "string"
+        },
+        "confirmed_claims": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "product": {
+          "type": "string"
+        },
+        "brand": {
+          "type": "string"
+        },
+        "style": {
+          "type": "string"
+        },
+        "strategy": {
+          "type": "string"
+        },
+        "source": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "concept",
+        "audience",
+        "confirmed_claims",
+        "product",
+        "brand",
+        "style",
+        "strategy",
+        "source"
+      ],
+      "additionalProperties": false
+    },
+    "artifacts": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "path": {
+            "type": "string"
+          },
+          "sha256": {
+            "type": "string",
+            "pattern": "^[0-9a-f]{64}$"
+          }
+        },
+        "required": [
+          "path",
+          "sha256"
+        ],
+        "additionalProperties": false
+      }
+    }
+  },
+  "required": [
+    "stage",
+    "mode",
+    "data",
+    "artifacts"
+  ],
+  "additionalProperties": false
+}

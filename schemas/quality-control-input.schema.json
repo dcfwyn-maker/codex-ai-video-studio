@@ -1,0 +1,26 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "quality-control-input",
+  "type": "object",
+  "properties": {
+    "project": {
+      "$ref": "project.schema.json"
+    },
+    "asset-consistency": {
+      "$ref": "asset-consistency.schema.json"
+    },
+    "video-generation": {
+      "$ref": "video-generation.schema.json"
+    },
+    "auto-editing": {
+      "$ref": "auto-editing.schema.json"
+    }
+  },
+  "required": [
+    "project",
+    "asset-consistency",
+    "video-generation",
+    "auto-editing"
+  ],
+  "additionalProperties": false
+}

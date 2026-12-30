@@ -1,0 +1,16 @@
+test_approval_resume_full_pipeline_redo (test_studio.StudioTests.test_approval_resume_full_pipeline_redo) ... ok
+test_budget_authorization_and_cache (test_studio.StudioTests.test_budget_authorization_and_cache) ... ok
+test_codex_authored_plan (test_studio.StudioTests.test_codex_authored_plan) ... ok
+test_gateway_protocol_and_settlement_offline (test_studio.StudioTests.test_gateway_protocol_and_settlement_offline) ... ok
+test_gateway_requires_explicit_env (test_studio.StudioTests.test_gateway_requires_explicit_env) ... ok
+test_mock_retry (test_studio.StudioTests.test_mock_retry) ... ok
+test_refuse_overwrite_and_asset_mutation (test_studio.StudioTests.test_refuse_overwrite_and_asset_mutation) ... ok
+test_reject_invalid_config (test_studio.StudioTests.test_reject_invalid_config) ... ok
+test_run_lock (test_studio.StudioTests.test_run_lock) ... ok
+test_schema_and_skills (test_studio.StudioTests.test_schema_and_skills) ... ok
+test_uncertain_paid_failure_and_reconcile (test_studio.StudioTests.test_uncertain_paid_failure_and_reconcile) ... ok
+
+----------------------------------------------------------------------
+Ran 11 tests in 3.314s
+
+OK

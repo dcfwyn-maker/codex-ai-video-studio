@@ -1,0 +1,26 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "auto-editing-input",
+  "type": "object",
+  "properties": {
+    "project": {
+      "$ref": "project.schema.json"
+    },
+    "storyboard-design": {
+      "$ref": "storyboard-design.schema.json"
+    },
+    "video-generation": {
+      "$ref": "video-generation.schema.json"
+    },
+    "audio-production": {
+      "$ref": "audio-production.schema.json"
+    }
+  },
+  "required": [
+    "project",
+    "storyboard-design",
+    "video-generation",
+    "audio-production"
+  ],
+  "additionalProperties": false
+}

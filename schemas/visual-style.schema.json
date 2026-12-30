@@ -1,0 +1,86 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "visual-style",
+  "type": "object",
+  "properties": {
+    "stage": {
+      "enum": [
+        "visual-style"
+      ]
+    },
+    "mode": {
+      "enum": [
+        "mock",
+        "import",
+        "gateway"
+      ]
+    },
+    "data": {
+      "type": "object",
+      "properties": {
+        "style": {
+          "type": "string"
+        },
+        "palette": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "lighting": {
+          "type": "string"
+        },
+        "composition": {
+          "type": "string"
+        },
+        "fps": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "resolution": {
+          "type": "array",
+          "items": {
+            "type": "integer",
+            "minimum": 1
+          }
+        }
+      },
+      "required": [
+        "style",
+        "palette",
+        "lighting",
+        "composition",
+        "fps",
+        "resolution"
+      ],
+      "additionalProperties": false
+    },
+    "artifacts": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "path": {
+            "type": "string"
+          },
+          "sha256": {
+            "type": "string",
+            "pattern": "^[0-9a-f]{64}$"
+          }
+        },
+        "required": [
+          "path",
+          "sha256"
+        ],
+        "additionalProperties": false
+      }
+    }
+  },
+  "required": [
+    "stage",
+    "mode",
+    "data",
+    "artifacts"
+  ],
+  "additionalProperties": false
+}

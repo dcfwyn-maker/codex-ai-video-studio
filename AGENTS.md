@@ -1,0 +1,11 @@
+# Codex AI Video Studio — 项目级使用规则
+- 本仓库包含 1 个总导演及 12 个项目级 Skill，入口为 .agents/skills/video-director/SKILL.md。不要把它们视为已全局安装的个人 Skill。
+- 用户自然语言由 Codex 理解，提取真实的产品、品牌、SKU、卖点、风格、时长、预算等，映射到 studio new；不明卖点不得编造。
+- 从项目根目录运行 python -m studio --help；首次使用先跑 Mock。仅在用户显式授权和预算明确时允许付费 Provider。
+- 原始产品图只复制不覆盖。结构、比例、颜色、包装文字、LOGO、SKU 均锁定；未知视角不要凭空补造。
+- 审核节点：storyboard-design、keyframe-generation、quality-control。真实模式强制后两者审核。
+- 不得伪造 API 成功、生成结果、价格或人工审批。不允许代用户批准真实素材。
+- 单镜头问题用 redo Sxx；保留其他镜头缓存；不确定计费先对账。
+- 默认原创音频通过合规工具制作；仅可导入用户授权的音源，禁止抓取或复现受保护音乐。Mock 音轨为静音。
+- 所有状态、素材和最终结果都保存在项目目录，最终检查 output/delivery.json、质检报告与成片。
+- 对真实商业创意，先由 Codex 根据用户需求和参考图生成符合 schemas/plan.schema.json 的计划（可包含 creative-planning、script-writing、storyboard-design、visual-style、motion-prompt），然后使用 studio new --plan 传入。省略的阶段使用离线模板。必须让客户审核创意与产品宣称；引擎不会自动理解图像语义。

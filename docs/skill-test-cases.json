@@ -1,0 +1,67 @@
+[
+  {
+    "skill": "video-director",
+    "case": "30秒项目离线执行完12阶段，预算0，重做单镜头不重算其他镜头。",
+    "acceptance": "所有阶段有结构化结果、已授权调用、可恢复、真实状态可追踪。"
+  },
+  {
+    "skill": "creative-planning",
+    "case": "用户给出保温杯但无保温时长，不能写24小时保温。",
+    "acceptance": "策划方向符合 brief，未把推测变成事实。"
+  },
+  {
+    "skill": "script-writing",
+    "case": "30秒脚本不捏造销量或功效。",
+    "acceptance": "广告宣称均来自 confirmed_claims；旁白长度与成片时长相符。"
+  },
+  {
+    "skill": "storyboard-design",
+    "case": "30秒6镜头，S01至S06 起止无缺口。",
+    "acceptance": "ID 唯一且连续，时长总和等于需求；分镜可制作。"
+  },
+  {
+    "skill": "visual-style",
+    "case": "9:16 固定1080×1920，所有镜头保持风格规范。",
+    "acceptance": "风格统一，光线不能改变产品真实颜色，分辨率符合项目。"
+  },
+  {
+    "skill": "asset-consistency",
+    "case": "单张正面图锁定 SKU，不生成未提供的背面标签。",
+    "acceptance": "输入哈希一致；对产品外观逐项人工核查。"
+  },
+  {
+    "skill": "keyframe-generation",
+    "case": "重做S02仅生成S02新版首尾帧；其他镜头保持缓存。",
+    "acceptance": "每镜头两张完整图片；尺寸正确，核查产品一致性；真实素材必须审核。"
+  },
+  {
+    "skill": "motion-prompt",
+    "case": "正面包装特写只推进，不环绕至未知背面。",
+    "acceptance": "每个镜头恰有一份提示词，静物主体保持稳定。"
+  },
+  {
+    "skill": "video-generation",
+    "case": "模拟断网或超时，保留未完成状态并恢复。",
+    "acceptance": "素材存在且可解码，目标时长后期可对齐；Mock 不伪装真实生成。"
+  },
+  {
+    "skill": "audio-production",
+    "case": "Mock 30秒立体声静音 WAV。",
+    "acceptance": "音源合法，时长匹配，关键旁白清晰；静音明确标记。"
+  },
+  {
+    "skill": "auto-editing",
+    "case": "六镜头按序合成30秒 MP4。",
+    "acceptance": "时长匹配，有音轨和字幕文件，无错序。"
+  },
+  {
+    "skill": "quality-control",
+    "case": "损坏视频阻止导出；Mock 语义质检标记不适用。",
+    "acceptance": "技术检查全部成功；真实模式完成审核后才可导出。"
+  },
+  {
+    "skill": "final-export",
+    "case": "30秒 Mock 文件标记 mock=true，输出哈希匹配。",
+    "acceptance": "最终文件可播放，来源透明，交付清单可校验。"
+  }
+]

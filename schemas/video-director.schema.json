@@ -1,0 +1,93 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "video-director",
+  "type": "object",
+  "properties": {
+    "project": {
+      "type": "string"
+    },
+    "mode": {
+      "enum": [
+        "mock",
+        "import",
+        "gateway"
+      ]
+    },
+    "budget": {
+      "type": "object",
+      "properties": {
+        "limit_cents": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "committed_cents": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "remaining_cents": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "currency": {
+          "enum": [
+            "CNY"
+          ]
+        },
+        "note": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "limit_cents",
+        "committed_cents",
+        "remaining_cents",
+        "currency",
+        "note"
+      ],
+      "additionalProperties": false
+    },
+    "stages": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "name": {
+            "type": "string"
+          },
+          "status": {
+            "type": "string"
+          },
+          "approved": {
+            "type": [
+              "boolean",
+              "null"
+            ]
+          }
+        },
+        "required": [
+          "name",
+          "status",
+          "approved"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "jobs": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {},
+        "required": [],
+        "additionalProperties": true
+      }
+    }
+  },
+  "required": [
+    "project",
+    "mode",
+    "budget",
+    "stages",
+    "jobs"
+  ],
+  "additionalProperties": false
+}

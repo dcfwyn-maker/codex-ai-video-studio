@@ -1,0 +1,128 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "project",
+  "type": "object",
+  "properties": {
+    "name": {
+      "type": "string"
+    },
+    "image": {
+      "type": "string"
+    },
+    "image_sha256": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{64}$"
+    },
+    "brief": {
+      "type": "string",
+      "minLength": 1
+    },
+    "product": {
+      "type": "string"
+    },
+    "brand": {
+      "type": "string"
+    },
+    "sku": {
+      "type": "string"
+    },
+    "audience": {
+      "type": "string"
+    },
+    "claims": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "style": {
+      "type": "string"
+    },
+    "duration": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 120
+    },
+    "shots": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 24
+    },
+    "width": {
+      "type": "integer",
+      "minimum": 64,
+      "maximum": 4096,
+      "multipleOf": 2
+    },
+    "height": {
+      "type": "integer",
+      "minimum": 64,
+      "maximum": 4096,
+      "multipleOf": 2
+    },
+    "fps": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 60
+    },
+    "budget_cents": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "attempts": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 5
+    },
+    "review": {
+      "type": "boolean"
+    },
+    "mode": {
+      "enum": [
+        "mock",
+        "import",
+        "gateway"
+      ]
+    },
+    "import_dir": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "plan": {
+      "type": "string"
+    },
+    "plan_sha256": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{64}$"
+    },
+    "project_id": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{32}$"
+    }
+  },
+  "required": [
+    "name",
+    "image",
+    "image_sha256",
+    "brief",
+    "product",
+    "brand",
+    "sku",
+    "audience",
+    "claims",
+    "style",
+    "duration",
+    "shots",
+    "width",
+    "height",
+    "fps",
+    "budget_cents",
+    "attempts",
+    "review",
+    "mode",
+    "import_dir"
+  ],
+  "additionalProperties": false
+}

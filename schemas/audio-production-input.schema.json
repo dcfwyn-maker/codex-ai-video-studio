@@ -1,0 +1,22 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "audio-production-input",
+  "type": "object",
+  "properties": {
+    "project": {
+      "$ref": "project.schema.json"
+    },
+    "script-writing": {
+      "$ref": "script-writing.schema.json"
+    },
+    "storyboard-design": {
+      "$ref": "storyboard-design.schema.json"
+    }
+  },
+  "required": [
+    "project",
+    "script-writing",
+    "storyboard-design"
+  ],
+  "additionalProperties": false
+}

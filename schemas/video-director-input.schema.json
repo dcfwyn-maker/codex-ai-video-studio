@@ -1,0 +1,14 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "video-director-input",
+  "type": "object",
+  "properties": {
+    "project": {
+      "$ref": "project.schema.json"
+    }
+  },
+  "required": [
+    "project"
+  ],
+  "additionalProperties": false
+}

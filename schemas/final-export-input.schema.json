@@ -1,0 +1,22 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "final-export-input",
+  "type": "object",
+  "properties": {
+    "project": {
+      "$ref": "project.schema.json"
+    },
+    "auto-editing": {
+      "$ref": "auto-editing.schema.json"
+    },
+    "quality-control": {
+      "$ref": "quality-control.schema.json"
+    }
+  },
+  "required": [
+    "project",
+    "auto-editing",
+    "quality-control"
+  ],
+  "additionalProperties": false
+}

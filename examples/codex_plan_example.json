@@ -1,0 +1,13 @@
+{
+  "storyboard-design": {
+    "duration": 30,
+    "shots": [
+      {"id":"S01","start":0,"duration":5,"role":"悬念开场","motion":"慢推","visual":"原图产品轮廓，深灰背景","caption":"Discover","transition":"cut"},
+      {"id":"S02","start":5,"duration":5,"role":"细节","motion":"横移","visual":"真实包装正面细节，柔光","caption":"Details","transition":"cut"},
+      {"id":"S03","start":10,"duration":5,"role":"产品展示","motion":"慢推","visual":"统一产品品牌，原始颜色","caption":"Product focus","transition":"cut"},
+      {"id":"S04","start":15,"duration":5,"role":"氛围","motion":"固定","visual":"高端深色空间，不改变原图产品","caption":"Experience","transition":"cut"},
+      {"id":"S05","start":20,"duration":5,"role":"主视觉","motion":"拉远","visual":"完整产品轮廓，清晰标签","caption":"Hero shot","transition":"cut"},
+      {"id":"S06","start":25,"duration":5,"role":"结束","motion":"固定","visual":"原始产品图与品牌画面","caption":"Brand","transition":"cut"}
+    ]
+  }
+}

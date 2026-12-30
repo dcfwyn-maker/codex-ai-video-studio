@@ -1,0 +1,18 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "asset-consistency-input",
+  "type": "object",
+  "properties": {
+    "project": {
+      "$ref": "project.schema.json"
+    },
+    "visual-style": {
+      "$ref": "visual-style.schema.json"
+    }
+  },
+  "required": [
+    "project",
+    "visual-style"
+  ],
+  "additionalProperties": false
+}
